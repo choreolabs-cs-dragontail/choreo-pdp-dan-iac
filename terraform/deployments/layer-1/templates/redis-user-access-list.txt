@@ -1,0 +1,5 @@
+user default on >%s ~* +@all
+user sts_user on >%s ~STS:* +@all -@dangerous -@admin +restore
+user alerting_api_user on >%s ~{alerting-api}:* +@all -@dangerous -@admin
+user cost_optimizer_user on >%s ~cost-optimizer:* +@all -@dangerous -@admin
+user apk_rate_limit_user on >%s ~APK_RATELIMIT:* +@all -@dangerous -@admin
